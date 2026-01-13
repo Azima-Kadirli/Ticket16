@@ -1,1 +1,35 @@
-﻿
+﻿@model List<CategoryGetVM>
+
+<div class="container">
+    
+    <div class="row">
+        <div class="col-2">
+            <a class="btn btn-success" asp-action="Create">Create</a>
+        </div>
+        <table class="table table-striped">
+            <thead>
+            <tr>
+                <th scope="col">Id</th>
+                <th scope="col">Name</th>
+                <th scope="col">Actions</th>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var category in Model)
+            {
+                <tr>
+                    <th scope="row">@category.Id</th>
+                    <td>@category.Name</td>
+                    <td>
+                        <a asp-action="Update" asp-route-id="@category.Id" class="btn btn-warning">Update</a>
+                        <a asp-action="Delete" asp-route-id="@category.Id" class="btn btn-warning">Delete</a>
+                    </td>
+                </tr>
+            }
+
+            </tbody>
+        </table>
+
+    </div>
+</div>
+

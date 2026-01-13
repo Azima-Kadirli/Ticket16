@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace Ticket16.Areas.Admin.Controllers
-{
+namespace Ticket16.Areas.Admin.Controllers;
+[Area("Admin")]
     public class HomeController : Controller
     {
         public IActionResult Index()
@@ -9,4 +9,4 @@ namespace Ticket16.Areas.Admin.Controllers
             return View();
         }
     }
-}
+
